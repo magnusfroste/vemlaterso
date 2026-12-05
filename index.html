@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- On skolappar.org Kotten, Skolappar's home button, floats at the top left: the 80 × 80 px there stay
+       empty (style.css, .bar and the screens start below it). -->
+  <title>Vem låter så? – djur med Kotten</title>
+  <meta name="description" content="För förskolan: lyssna på djuren på bondgården, i skogen och vid dammen, gissa vem som låter, vem som bor var och vem som är mamma. Allt läses upp.">
+  <meta name="theme-color" content="#3f7d3a">
+  <meta name="skolappar:version" content="1.0.0">
+  <meta name="skolappar:updated" content="2026-12-05">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <!-- Skolappar's snippet: anonymous counts of how the app is used, for its maker. Remove the line to opt out. -->
+  <script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <header class="bar">
+      <div class="pips" id="pips" role="progressbar" aria-label="Hur långt du har kommit" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" hidden></div>
+      <span class="spacer"></span>
+      <button class="icon-button" id="home" type="button" aria-label="Tillbaka till lekarna" hidden>🏠</button>
+      <button class="icon-button" id="sound" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+    </header>
+
+    <!-- Start: four games, chosen by their pictures -->
+    <section class="screen" id="start">
+      <div class="hello">
+        <button class="kotten-talk" id="hello" type="button" aria-label="Kotten säger hej – tryck för att höra">
+          <img src="bilder/kotten/hej.svg" alt="">
+        </button>
+        <h1>Vem låter så? <span>djur med Kotten</span></h1>
+      </div>
+      <div class="games">
+        <button class="game" type="button" data-game="lyssna" aria-label="Lek 1: Lyssna på djuren">
+          <span class="game-pic trio"><img src="bilder/ko.svg" alt=""><img src="bilder/gris.svg" alt=""><img src="bilder/katt.svg" alt=""></span>
+          <span class="game-name">Lyssna</span>
+          <span class="game-stars" data-stars="lyssna" aria-hidden="true"></span>
+        </button>
+        <button class="game" type="button" data-game="ljud" aria-label="Lek 2: Vem låter så?">
+          <span class="game-pic duo"><span class="ear-pic" aria-hidden="true">👂</span><img src="bilder/tupp.svg" alt=""></span>
+          <span class="game-name">Vem låter så?</span>
+          <span class="game-stars" data-stars="ljud" aria-hidden="true"></span>
+        </button>
+        <button class="game" type="button" data-game="bor" aria-label="Lek 3: Vem bor var?">
+          <span class="game-pic duo"><img src="bilder/skog.svg" alt="" class="scene"><img src="bilder/uggla.svg" alt=""></span>
+          <span class="game-name">Vem bor var?</span>
+          <span class="game-stars" data-stars="bor" aria-hidden="true"></span>
+        </button>
+        <button class="game" type="button" data-game="ungar" aria-label="Lek 4: Vem är mamma?">
+          <span class="game-pic duo"><img src="bilder/far.svg" alt=""><img src="bilder/lamm.svg" alt="" class="baby"></span>
+          <span class="game-name">Vem är mamma?</span>
+          <span class="game-stars" data-stars="ungar" aria-hidden="true"></span>
+        </button>
+      </div>
+      <p class="trains">Tränar: att lyssna, djur och natur, nya ord – Lpfö 18</p>
+      <details class="adult" id="adult">
+        <summary>För vuxna</summary>
+        <div class="today" id="today"></div>
+        <p><b>Vad barnet övar (Lpfö 18).</b> Förskolan ska ge barnen möjlighet att utveckla sitt intresse för och sin förståelse av naturen och samspelet mellan människor, djur och natur. Här lär barnet känna igen djuren på bondgården, i skogen och vid dammen, vad de heter och hur de låter, var de bor och vad deras ungar heter (kalv, lamm, ankunge, kattunge, valp). Lpfö 18 tar också upp att barnet ska få utveckla förmågan att lyssna och sitt ordförråd: i ”Vem låter så?” lyssnar barnet noga på ett ljud och kopplar det till rätt djur.</p>
+        <p><b>Så leker ni.</b> Fyra lekar. I ”Lyssna” trycker barnet på djuren och hör dem säga sitt namn och sitt läte. De andra lekarna har fem uppgifter var: tryck på djuret, eller dra det dit. Allt läses upp av Kotten och visas med bilder – barnet behöver inte kunna läsa. Blir det fel får barnet höra ljudet igen eller en ledtråd; efter två försök visar Kotten svaret. Ingen tid, inga poäng att förlora. Går det bra blir det fler djur att välja mellan nästa gång.</p>
+        <p><b>Prata om det tillsammans.</b></p>
+        <ul>
+          <li>Härma djuren tillsammans: hur låter en ko? Och en uggla? Vem kan låta som en groda?</li>
+          <li>Prata om var djuren bor: ”Har du sett en älg? I skogen? Vad gör korna på vintern?”</li>
+          <li>Leta djur och djurspår ute – fåglar som sjunger, ankor vid en damm, en katt på gården – och lyssna.</li>
+        </ul>
+        <p>Djurens läten härmas av Kottens röst, som i en bilderbok – det är inga riktiga inspelade djur.</p>
+        <p class="free"><b>Gratis – ingen reklam, inga köp, inget sparas utanför enheten.</b> Bara hur långt barnet har kommit sparas, och bara på den här enheten. Inga konton, inga uppgifter om barnet.</p>
+        <p>Bilder: Kotten från Skolappar, djuren från Shipholm, bondgården och dammen ritade i appen. Röst: OmniVoice (k2-fsa, CC BY-NC). Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson AI USA, Inc., All Rights Reserved and Meta Llama 3 licensed under the Meta Llama 3 Community License, Copyright Meta Platforms, Inc., All Rights Reserved.</p>
+      </details>
+      <p class="facts">Förskola, 3–5 år · djur och natur, lyssna</p>
+      <p class="version" id="version"></p>
+      <p class="version">Röst: OmniVoice · CC BY-NC</p>
+    </section>
+
+    <!-- Lyssna: a board of animals to tap and hear -->
+    <section class="screen" id="board" hidden>
+      <div class="board" id="animals"></div>
+    </section>
+
+    <!-- The quiz games: Kotten says the task, the stage holds the sound, the place or the baby and the answers -->
+    <section class="screen" id="play" hidden>
+      <div class="coach">
+        <button class="kotten-talk" id="repeat" type="button" aria-label="Hör frågan igen">
+          <img id="coach-img" src="bilder/kotten/vantar.svg" alt="">
+          <span class="ear" aria-hidden="true">🔈</span>
+        </button>
+        <p class="say" id="say" aria-live="polite"></p>
+      </div>
+      <div class="stage" id="stage"></div>
+    </section>
+
+    <!-- The end of a round: Kotten cheers with the animals, play again or choose another game -->
+    <section class="screen" id="done" hidden>
+      <div class="cheer">
+        <div class="burst" id="burst" aria-hidden="true"></div>
+        <img src="bilder/kotten/jublar.svg" alt="Kotten jublar">
+      </div>
+      <div class="parade" id="parade" aria-hidden="true"></div>
+      <p class="stars" id="result"></p>
+      <div class="end-buttons">
+        <button class="primary" id="again" type="button" aria-label="En gång till">↻ <span>En gång till</span></button>
+        <button class="secondary" id="others" type="button" aria-label="Välj en annan lek">🏠 <span>Andra lekar</span></button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+[
+ {
+  "id": "hej",
+  "text": "Hej! Jag är Kotten. Vill du lyssna på djuren? Tryck på en bild."
+ },
+ {
+  "id": "utforska",
+  "text": "Tryck på djuren och lyssna! Vad säger de?"
+ },
+ {
+  "id": "nastan",
+  "text": "Nästan! Prova en gång till."
+ },
+ {
+  "id": "lyssna-igen",
+  "text": "Nästan! Lyssna en gång till."
+ },
+ {
+  "id": "visa",
+  "text": "Titta, här är det! Tryck på det."
+ },
+ {
+  "id": "klar",
+  "text": "Vad bra du lyssnade! Vill du spela en gång till?"
+ },
+ {
+  "id": "klar-2",
+  "text": "Hurra! Alla djuren är glada!"
+ },
+ {
+  "id": "e-ko",
+  "text": "Det här är en ko. Kon säger muuu!"
+ },
+ {
+  "id": "e-gris",
+  "text": "Det här är en gris. Grisen säger nöff, nöff!"
+ },
+ {
+  "id": "e-far",
+  "text": "Det här är ett får. Fåret säger bääää!"
+ },
+ {
+  "id": "e-hast",
+  "text": "Det här är en häst. Hästen gnäggar: ihihihi!"
+ },
+ {
+  "id": "e-tupp",
+  "text": "Det här är en tupp. Tuppen säger kuckeliku!"
+ },
+ {
+  "id": "e-katt",
+  "text": "Det här är en katt. Katten säger mjau!"
+ },
+ {
+  "id": "e-hund",
+  "text": "Det här är en hund. Hunden säger vov, vov!"
+ },
+ {
+  "id": "e-mus",
+  "text": "Det här är en mus. Musen säger pip, pip!"
+ },
+ {
+  "id": "e-anka",
+  "text": "Det här är en anka. Ankan säger kvack, kvack!"
+ },
+ {
+  "id": "e-groda",
+  "text": "Det här är en groda. Grodan säger kväk, kväk!"
+ },
+ {
+  "id": "e-uggla",
+  "text": "Det här är en uggla. Ugglan säger uhu, uhu!"
+ },
+ {
+  "id": "e-alg",
+  "text": "Det här är en älg. Älgen bor i skogen. Den är jättestor!"
+ },
+ {
+  "id": "q-ko",
+  "text": "Muuu! Vem låter så?"
+ },
+ {
+  "id": "q-gris",
+  "text": "Nöff, nöff! Vem låter så?"
+ },
+ {
+  "id": "q-far",
+  "text": "Bääää! Vem låter så?"
+ },
+ {
+  "id": "q-hast",
+  "text": "Ihihihi! Vem låter så?"
+ },
+ {
+  "id": "q-tupp",
+  "text": "Kuckeliku! Vem låter så?"
+ },
+ {
+  "id": "q-katt",
+  "text": "Mjau! Vem låter så?"
+ },
+ {
+  "id": "q-hund",
+  "text": "Vov, vov! Vem låter så?"
+ },
+ {
+  "id": "q-mus",
+  "text": "Pip, pip! Vem låter så?"
+ },
+ {
+  "id": "q-anka",
+  "text": "Kvack, kvack! Vem låter så?"
+ },
+ {
+  "id": "q-groda",
+  "text": "Kväk, kväk! Vem låter så?"
+ },
+ {
+  "id": "q-uggla",
+  "text": "Uhu, uhu! Vem låter så?"
+ },
+ {
+  "id": "p-gard",
+  "text": "Vem bor på bondgården? Tryck på djuret som bor på bondgården."
+ },
+ {
+  "id": "p-skog",
+  "text": "Vem bor i skogen? Tryck på djuret som bor i skogen."
+ },
+ {
+  "id": "p-damm",
+  "text": "Vem bor vid dammen? Tryck på djuret som bor vid dammen."
+ },
+ {
+  "id": "r-gard",
+  "text": "Ja! Det bor på bondgården."
+ },
+ {
+  "id": "r-skog",
+  "text": "Ja! Det bor i skogen."
+ },
+ {
+  "id": "r-damm",
+  "text": "Ja! Det bor vid dammen."
+ },
+ {
+  "id": "b-kalv",
+  "text": "Här är en liten kalv. Vem är kalvens mamma?"
+ },
+ {
+  "id": "m-kalv",
+  "text": "Ja! Kalven är kons unge."
+ },
+ {
+  "id": "b-lamm",
+  "text": "Här är ett litet lamm. Vem är lammets mamma?"
+ },
+ {
+  "id": "m-lamm",
+  "text": "Ja! Lammet är fårets unge."
+ },
+ {
+  "id": "b-ankunge",
+  "text": "Här är en liten ankunge. Vem är ankungens mamma?"
+ },
+ {
+  "id": "m-ankunge",
+  "text": "Ja! Ankungen är ankans unge."
+ },
+ {
+  "id": "b-kattunge",
+  "text": "Här är en liten kattunge. Vem är kattungens mamma?"
+ },
+ {
+  "id": "m-kattunge",
+  "text": "Ja! Kattungen är kattens unge."
+ },
+ {
+  "id": "b-valp",
+  "text": "Här är en liten valp. Vem är valpens mamma?"
+ },
+ {
+  "id": "m-valp",
+  "text": "Ja! Valpen är hundens unge."
+ }
+]

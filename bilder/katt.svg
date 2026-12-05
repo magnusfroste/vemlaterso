@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><g transform="translate(18 18) scale(0.88)" stroke="#2b2233" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<path d="M196 262c40 0 58-30 48-60-6-18-24-22-30-10" fill="none" stroke-width="16" stroke="#2b2233"/>
+<path d="M196 262c40 0 58-30 48-60-6-18-24-22-30-10" fill="none" stroke-width="7" stroke="#f29a3a"/>
+<path d="M92 262c-8-40 0-90 30-112h44c30 22 40 70 32 112z" fill="#f29a3a"/>
+<path d="M120 190c10 4 22 4 32 0M118 220c12 4 26 4 38 0" fill="none"/>
+<path d="M90 60l14 44 36-18z" fill="#f29a3a"/><path d="M194 60l-14 44-36-18z" fill="#f29a3a"/>
+<circle cx="142" cy="112" r="54" fill="#f29a3a"/>
+<path d="M98 66l10 30 18-10zM186 66l-10 30-18-10z" fill="#f7c6b8" stroke-width="0"/>
+<circle cx="122" cy="106" r="8" fill="#2b2233" stroke-width="0"/><circle cx="162" cy="106" r="8" fill="#2b2233" stroke-width="0"/>
+<path d="M136 124h12l-6 7z" fill="#e07a8a" stroke-width="4"/>
+<path d="M142 131v6M142 137c-6 6-12 6-16 2M142 137c6 6 12 6 16 2" fill="none" stroke-width="4"/>
+<path d="M98 126l-26-4M98 134l-24 6M186 126l26-4M186 134l24 6" fill="none" stroke-width="4"/>
+<ellipse cx="118" cy="262" rx="20" ry="9" fill="#f29a3a"/><ellipse cx="170" cy="262" rx="20" ry="9" fill="#f29a3a"/></g></svg>
